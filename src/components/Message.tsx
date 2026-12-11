@@ -5,7 +5,6 @@ import { copyText } from '../lib/clipboard'
 import { getProvider } from '../lib/models'
 import {
   CopyIcon,
-  LogoMark,
   RefreshIcon,
   SparkIcon,
   SpeakerIcon,
