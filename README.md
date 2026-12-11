@@ -1,4 +1,4 @@
-# PodAI (പോടാ!)
+# PodAI
 
 **PodAI** is a privacy-first, zero-retention AI client that brings the power of multiple LLMs directly to your local machine. Inspired by the colloquial Malayalam phrase *"Po Da"* (പോടാ - meaning "Go man!"), this app tells data-hungry tech giants to "go away" while giving you complete control over your prompts. 
 
